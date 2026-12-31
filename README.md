@@ -241,4 +241,7 @@ Master's Degree Thesis
 Politecnico di Bari
 
 Supervisor: Prof. Domenico Buongiorno
+
 Co-supervisor: Prof. Vitoantonio Bevilacqua
+
+Academic Year: 2024/2025
